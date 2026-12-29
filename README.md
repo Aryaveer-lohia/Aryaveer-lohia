@@ -1,33 +1,22 @@
-<div align="center">
+# Aryaveer Lohia
 
-<!-- Capsule Render Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00ffcc,100:bd00ff&height=220&section=header&text=&fontSize=90" width="100%" alt="Header Banner" />
+I’m a computer science student at UPES Dehradun, specialising in cybersecurity. I build web applications for clients and tools for developers. I’m looking for an internship in software engineering.
 
-<!-- Typing Animation -->
-<a href="https://github.com/Aryaveer-lohia">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=39FF14&center=true&vCenter=true&random=false&width=600&height=50&lines=Hi%2C+I'm+Aryaveer;Cybersecurity+Enthusiast;Breaking+things+to+build+them+better" alt="Typing SVG" />
-</a>
+[Portfolio](https://aryaveer-lohia.github.io/) · [LinkedIn](https://www.linkedin.com/in/aryaveer-lohia-91b535310/) · [Email](mailto:aryaveerlohia2006@gmail.com)
 
-<p align="center">
-  <b>🎓 B.Tech CSE (Cybersecurity) @ UPES Dehradun</b>
-</p>
+## Selected projects
 
-<!-- Social Badges -->
-<p align="center">
-  <a href="https://github.com/Aryaveer-lohia" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=39FF14&labelColor=0d1117" alt="GitHub Badge" />
-  </a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=00ffcc&labelColor=0d1117" alt="LinkedIn Badge" />
-  </a>
-  <a href="mailto:ARYAVEER.25719@stu.upes.ac.in" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=bd00ff&labelColor=0d1117" alt="Email Badge" />
-  </a>
-</p>
+| Project | What I built | Explore |
+| --- | --- | --- |
+| **Client Lead Management System** | A React and Express app that takes a contact form submission through follow-up, status changes and conversion tracking in MongoDB. | [Source](https://github.com/Aryaveer-lohia/Client-Lead-Management-System) · [Architecture](https://github.com/Aryaveer-lohia/Client-Lead-Management-System/blob/main/docs/architecture.md) |
+| **checkout-lint** | A Node.js CLI and GitHub Action that scans Git paths for Windows checkout problems and case collisions. It caught a trailing space in a folder name in my C exercises. | [Source](https://github.com/Aryaveer-lohia/checkout-lint) · [Tests](https://github.com/Aryaveer-lohia/checkout-lint/tree/main/test) |
+| **Healing Handz** | A clinic website and a staff portal for updating service descriptions, testimonials and media. | [Public prototype](https://github.com/Aryaveer-lohia/Healing-Handz) · [Website](https://healinghandz.com/) |
+| **Gau Amrit Farms** | A dairy storefront with pack-size pricing, WhatsApp ordering and a separate booking flow for daily milk delivery. | [Case study](https://github.com/Aryaveer-lohia/Aryaveer-lohia/blob/main/gau-amrit-farms.md) · [Website](https://gauamritfarms.com/) |
 
-</div>
+[Portfolio source code](https://github.com/Aryaveer-lohia/aryaveer-lohia.github.io) · React, Vite and Three.js
 
----
+<details>
+<summary>GitHub activity and skills</summary>
 
 <div align="center">
 
@@ -114,46 +103,5 @@
 
 <br/>
 
-<!-- Featured Projects (2-column layout using real repositories) -->
-<table align="center" border="0" cellpadding="0" cellspacing="10">
-  <tr valign="top">
-    <td align="center" width="50%">
-      <a href="https://github.com/Aryaveer-lohia/LINUX-LAB">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Aryaveer-lohia&repo=LINUX-LAB&theme=radical&hide_border=true&bg_color=0d1117&title_color=39FF14&icon_color=00ffcc&text_color=c9d1d9" alt="LINUX-LAB Project Card" width="100%" />
-      </a>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/Aryaveer-lohia/Bloom-Notes">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Aryaveer-lohia&repo=Bloom-Notes&theme=radical&hide_border=true&bg_color=0d1117&title_color=39FF14&icon_color=00ffcc&text_color=c9d1d9" alt="Bloom-Notes Project Card" width="100%" />
-      </a>
-    </td>
-  </tr>
-  <tr valign="top">
-    <td align="center" width="50%">
-      <a href="https://github.com/Aryaveer-lohia/100-days-codding-">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Aryaveer-lohia&repo=100-days-codding-&theme=radical&hide_border=true&bg_color=0d1117&title_color=39FF14&icon_color=00ffcc&text_color=c9d1d9" alt="100-days-codding- Project Card" width="100%" />
-      </a>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/Aryaveer-lohia/our-story-so-far">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Aryaveer-lohia&repo=our-story-so-far&theme=radical&hide_border=true&bg_color=0d1117&title_color=39FF14&icon_color=00ffcc&text_color=c9d1d9" alt="our-story-so-far Project Card" width="100%" />
-      </a>
-    </td>
-  </tr>
-</table>
-
 </div>
-
----
-
-<div align="center">
-
-<!-- Visitor Counter -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Aryaveer-lohia&label=PROFILE+VIEWS&color=39FF14&style=for-the-badge&base=100" alt="Profile Views" />
-</p>
-
-<!-- Footer Banner -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:00ffcc,100:bd00ff&height=120&section=footer" width="100%" alt="Footer Banner" />
-
-</div>
+</details>
